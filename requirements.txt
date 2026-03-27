@@ -33,7 +33,7 @@ pyzmq==26.0.3
 requests==2.32.3
 six==1.16.0
 stack-data==0.6.3
-tornado==6.4
+tornado==6.5
 traitlets==5.14.3
 trufflepig-py==0.1.6
 urllib3==2.2.1
